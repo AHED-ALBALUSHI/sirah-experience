@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رحلة سيرة نبينا محمد ﷺ — alking.tech</title>
+<style>
+:root{
+ --bg:#f7f2ff;--paper:#fffdf8;--ink:#21172d;--muted:#756b80;
+ --purple:#6b3fbd;--purple2:#9a70df;--gold:#caa24a;--line:#e7dbf3;
+ --dark:#21152e;--shadow:0 24px 70px rgba(55,28,82,.12);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+ background:
+ radial-gradient(circle at 8% 8%,rgba(154,112,223,.22),transparent 27%),
+ radial-gradient(circle at 94% 28%,rgba(202,162,74,.13),transparent 22%),
+ linear-gradient(135deg,#f8f3ff 0%,#fffdf8 54%,#f1e8fb 100%);
+ line-height:1.75;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.32;
+ background-image:linear-gradient(90deg,rgba(107,63,189,.045) 1px,transparent 1px),linear-gradient(rgba(107,63,189,.045) 1px,transparent 1px);
+ background-size:36px 36px;mask-image:linear-gradient(to bottom,#000,transparent 75%)}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:950;font-size:1.25rem;color:var(--purple);letter-spacing:.2px}
+.navpill{border:1px solid var(--line);background:rgba(255,255,255,.75);backdrop-filter:blur(10px);padding:7px 14px;border-radius:999px;color:var(--muted);font-size:.84rem}
+.hero{padding:70px 0 55px;position:relative}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--purple);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-weight:850;box-shadow:0 10px 30px rgba(107,63,189,.08)}
+h1{font-size:clamp(2.5rem,6vw,5.2rem);line-height:1.05;margin:20px 0 17px;letter-spacing:-1.5px}
+.grad{background:linear-gradient(90deg,var(--purple),#a35fc9,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.12rem;color:var(--muted);max-width:650px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border-radius:15px;font-weight:900;cursor:pointer;border:1px solid transparent;transition:.22s}
+.btn:hover{transform:translateY(-3px)}.primary{background:var(--purple);color:#fff;box-shadow:0 16px 30px rgba(107,63,189,.22)}
+.light{background:#fff;border-color:var(--line);color:var(--purple)}
+.visual{position:relative;min-height:420px}
+.routeCard{position:absolute;inset:0;background:linear-gradient(145deg,#7b4dcc,#4e2c91);border-radius:36px;box-shadow:var(--shadow);overflow:hidden;color:#fff}
+.routeCard:before{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(255,255,255,.18);border-radius:50%;top:-130px;left:-110px}
+.routeCard:after{content:"";position:absolute;width:480px;height:480px;border:1px dashed rgba(255,255,255,.2);border-radius:50%;bottom:-310px;right:-120px}
+.stars{position:absolute;inset:0;background:radial-gradient(circle at 18% 24%,#fff 0 1px,transparent 2px),radial-gradient(circle at 76% 20%,#fff 0 1px,transparent 2px),radial-gradient(circle at 62% 72%,#fff 0 1px,transparent 2px);opacity:.45}
+.mapline{position:absolute;left:13%;right:13%;top:53%;height:2px;background:linear-gradient(90deg,transparent,#e8c66c,#fff,transparent);transform:rotate(-9deg);filter:drop-shadow(0 0 8px #e8c66c)}
+.node{position:absolute;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--purple);font-weight:950;border:4px solid #dcb95d;box-shadow:0 0 0 9px rgba(255,255,255,.09),0 12px 30px rgba(0,0,0,.18)}
+.n1{left:16%;top:58%}.n2{left:48%;top:49%}.n3{right:15%;top:40%}
+.ticket{position:absolute;left:9%;bottom:9%;width:220px;background:#fff;color:var(--ink);border-radius:18px;padding:15px 17px;box-shadow:0 18px 40px rgba(0,0,0,.18);transform:rotate(-5deg)}
+.ticket small{color:var(--muted)}.ticket b{display:block;font-size:1.05rem}.ticket .line{height:1px;background:#ddd;margin:10px 0}
+.passport{position:absolute;right:10%;top:12%;width:190px;background:#3f2675;color:#fff;border:1px solid rgba(255,255,255,.2);padding:18px;border-radius:20px;transform:rotate(6deg);box-shadow:0 20px 40px rgba(0,0,0,.18)}
+.passport .seal{width:58px;height:58px;border:2px dashed #e2bd59;border-radius:50%;display:grid;place-items:center;margin-bottom:12px;color:#e2bd59}
+.section{padding:72px 0}.sectionHead{text-align:center;max-width:760px;margin:0 auto 32px}.sectionHead h2{font-size:clamp(1.9rem,4vw,3rem);margin:0 0 7px}.sectionHead p{margin:0;color:var(--muted)}
+.featureGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:rgba(255,253,248,.9);border:1px solid var(--line);border-radius:25px;padding:25px;box-shadow:0 14px 45px rgba(55,28,82,.07);transition:.25s}.feature:hover{transform:translateY(-5px)}.feature .ico{font-size:1.7rem}.feature h3{margin:8px 0 5px}.feature p{color:var(--muted);margin:0}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.t{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 13px;text-align:center}.t b{display:block}.circle{width:36px;height:36px;margin:0 auto 9px;border-radius:50%;display:grid;place-items:center;background:var(--purple);color:#fff;font-weight:900}
+.promptBox{background:var(--dark);border-radius:30px;overflow:hidden;box-shadow:0 25px 75px rgba(33,21,46,.2)}.promptTop{display:flex;justify-content:space-between;align-items:center;padding:17px 20px;color:#fff;border-bottom:1px solid #ffffff15}.promptTop span{color:#cdbfe0;font-size:.85rem}pre{margin:0;padding:24px;max-height:540px;overflow:auto;white-space:pre-wrap;word-break:break-word;color:#f7f0ff;font:13px/1.85 ui-monospace,SFMono-Regular,Menlo,monospace}
+.refine{display:grid;grid-template-columns:1fr 1fr;gap:16px}.command{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}.command h3{margin-top:0}.command code{display:block;background:#f7f1ff;border-radius:14px;padding:14px;color:#4d3271;white-space:pre-wrap}
+.audit{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.audit div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px;text-align:center;font-weight:800}.audit span{display:block;font-size:1.4rem}
+.cta{background:linear-gradient(135deg,#241633,#6338a8);border-radius:34px;padding:42px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:25px;box-shadow:var(--shadow)}.cta h2{font-size:2rem;margin:0}.cta p{color:#ddd1eb;margin:5px 0 0}.cta .btn{background:#fff;color:var(--purple)}
+.follow{text-align:center;padding:75px 0}.follow h2{font-size:2.2rem;margin:0}.follow p{color:var(--muted)}footer{text-align:center;padding:25px 0 55px;color:var(--muted);font-size:.9rem}.gold{color:var(--gold)}
+.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:#241633;color:#fff;padding:10px 18px;border-radius:999px;opacity:0;transition:.25s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.heroGrid{grid-template-columns:1fr}.visual{min-height:380px}.featureGrid{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr}.audit{grid-template-columns:1fr 1fr}.cta{flex-direction:column;text-align:center}}
+@media(max-width:600px){nav{height:66px}.hero{padding:42px 0}.visual{min-height:330px}.ticket{width:180px}.passport{width:155px}.node{width:44px;height:44px}.featureGrid,.refine,.timeline,.audit{grid-template-columns:1fr}.section{padding:52px 0}.cta{padding:30px 22px}.cta h2{font-size:1.6rem}h1{letter-spacing:-.8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="brand">alking.tech</div><div class="navpill">برومبت + تجربة + طريقة التنفيذ</div></nav>
+
+<section class="hero">
+<div class="heroGrid">
+<div>
+<span class="kicker">✦ تجربة تعليمية تفاعلية</span>
+<h1>رحلة سيرة <span class="grad">نبينا محمد ﷺ</span></h1>
+<p class="lead">برومبت متكامل يساعدك على بناء تجربة تعليمية تفاعلية حقيقية، تجمع بين الرحلة والاستكشاف والتحديات والمعلومات والمكافآت.</p>
+<div class="actions">
+<a class="btn primary" href="https://share.gemini.google/28rAOtzDfoQY" target="_blank" rel="noopener">🚀 جرّب التجربة</a>
+<button class="btn light" onclick="copyPrompt()">📋 نسخ البرومبت</button>
+</div>
+</div>
+<div class="visual">
+<div class="routeCard"><div class="stars"></div><div class="mapline"></div><div class="node n1">01</div><div class="node n2">12</div><div class="node n3">25</div>
+<div class="passport"><div class="seal">رحلة</div><b>جواز الرحلة</b><small>محطات • اكتشاف • تعلّم</small></div>
+<div class="ticket"><small>تذكرة تعليمية</small><b>رحلة سيرة نبينا محمد ﷺ</b><div class="line"></div><small>25 محطة تفاعلية</small></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="sectionHead"><h2>ماذا ستحصل عليه؟</h2><p>كل ما تحتاجه لتبدأ بناء التجربة بدل الاكتفاء بفكرة أو تصميم ثابت.</p></div>
+<div class="featureGrid">
+<div class="feature"><div class="ico">🧭</div><h3>تجربة كاملة</h3><p>25 محطة ببنية قابلة للتوسع، مع مسار واضح من الاكتشاف إلى التعلم.</p></div>
+<div class="feature"><div class="ico">✨</div><h3>تفاعل حقيقي</h3><p>خرائط، اكتشاف، ترتيب، بطاقات، ألغاز، كشف وتحديات متنوعة.</p></div>
+<div class="feature"><div class="ico">🧪</div><h3>اختبار وإصلاح</h3><p>تعليمات صريحة لمراجعة DOM وJavaScript وScroll والمكتبات قبل التسليم.</p></div>
+</div>
+</section>
+
+<section class="section">
+<div class="sectionHead"><h2>طريقة التنفيذ</h2><p>من البرومبت إلى تجربة تعمل، بخطوات بسيطة.</p></div>
+<div class="timeline">
+<div class="t"><div class="circle">1</div><b>انسخ</b>البرومبت كاملًا</div>
+<div class="t"><div class="circle">2</div><b>افتح</b>Gemini داخل Canva</div>
+<div class="t"><div class="circle">3</div><b>الصق</b>البرومبت</div>
+<div class="t"><div class="circle">4</div><b>نفّذ</b>وابدأ البناء</div>
+<div class="t"><div class="circle">5</div><b>راجع</b>ثم حسّن النتيجة</div>
+</div>
+</section>
+
+<section class="section">
+<div class="sectionHead"><h2>لا يعجبك التصميم الأول؟</h2><p>لا تبدأ من الصفر. اطلب من Gemini أن يحلل النتيجة ويعيد تطويرها.</p></div>
+<div class="refine">
+<div class="command"><h3>↻ تحسين شامل</h3><code>التصميم جيد كبداية، لكن لا أريده كنسخة نهائية. حلّل التصميم الحالي وحدد نقاط الضعف في Layout وSpacing وTypography والألوان والتوازن البصري، ثم أعد بناءه بشكل أكثر احترافية وجاذبية. لا تكتفِ بتغيير الألوان؛ حسّن التكوين وتجربة المستخدم والتفاصيل البصرية مع الحفاظ على الفكرة والمحتوى الأساسي.</code></div>
+<div class="command"><h3>✦ إعادة بناء إبداعية</h3><code>تعامل مع التصميم الحالي كمسودة أولى فقط. أعد التفكير فيه كـArt Director محترف، ثم طوّر التصميم من جديد ليكون أكثر وضوحًا وتميزًا واحترافية. حافظ على المتطلبات الأساسية، ولا تتردد في إعادة ترتيب العناصر عندما يكون ذلك ضروريًا لتحسين النتيجة.</code></div>
+</div>
+</section>
+
+<section class="section">
+<div class="sectionHead"><h2>مراجعة ما قبل التسليم</h2><p>لا تعتبر المشروع مكتملًا حتى تنجح هذه المراجعات.</p></div>
+<div class="audit">
+<div><span>🎨</span>Visual QA</div><div><span>🧭</span>UX QA</div><div><span>⚙️</span>Code QA</div><div><span>📱</span>Responsive</div><div><span>📚</span>Content QA</div>
+</div>
+</section>
+
+<section class="section">
+<div class="sectionHead"><h2>📋 نسخ البرومبت كاملًا</h2><p>انسخ البرومبت كاملًا والصقه في Gemini داخل Canva لبدء بناء التجربة.</p></div>
+<div class="promptBox"><div class="promptTop"><b>البرومبت الكامل</b><span>جاهز للنسخ بالكامل</span><button class="btn primary" onclick="copyPrompt()">نسخ البرومبت</button></div><pre id="promptPreview"></pre></div>
+</section>
+
+<section class="section">
+<div class="cta"><div><h2>جاهز لتجربة الفكرة؟</h2><p>شاهد النسخة التجريبية ثم استخدم البرومبت لبناء نسختك.</p></div><a class="btn" href="https://share.gemini.google/28rAOtzDfoQY" target="_blank" rel="noopener">فتح التجربة ↗</a></div>
+</section>
+
+<section class="follow">
+<h2>إذا أعجبتك الفكرة ❤️</h2><p>تابع <b class="gold">alking.tech</b> للمزيد من التجارب التعليمية والبرومبتات والأفكار التقنية.</p>
+<a class="btn primary" href="https://www.instagram.com/alking.tech?igsi=MWhjcmI1a3lpa3Fn" target="_blank" rel="noopener">تابعني على Instagram</a>
+</section>
+
+<footer>صُنعت بفكرة تعليمية من <b>alking.tech</b> — تعلّم التقنية بطريقة مختلفة.</footer>
+</div>
+<div class="toast" id="toast">تم نسخ البرومبت ✓</div>
+
+<script>
+const promptText = `أنت تعمل كفريق متكامل لبناء تجربة تعليمية عربية تفاعلية احترافية للأطفال.
+
+اسم التجربة:
+«رحلة سيرة نبينا محمد ﷺ»
+
+أريد بناء تجربة Web تعليمية حقيقية، وليست Landing Page أو Quiz تقليدي أو Screenshot.
+
+الهدف:
+أن يشعر المستخدم بأنه يدخل رحلة تفاعلية عبر محطات من السيرة، ويكتشف المعلومات، ويحل التحديات، ويحصل على المكافآت.
+
+الهوية البصرية:
+Royal Purple + Soft Purple + Warm Ivory/Cream + Elegant Gold + Deep Purple/Dark Brown.
+استخدم بطاقات فاخرة، Rounded Corners، Soft Shadows، Subtle Gradients، Gold Borders، Glow خفيف، زخارف عربية بسيطة، SVG Icons، Illustrations متناسقة وحركة ناعمة. لا تستخدم Neon ولا تجعل كل شيء بنفسجيًا ولا تستخدم Emoji كأيقونات أساسية.
+
+التقنية المفضلة:
+React + TypeScript + Tailwind CSS + GSAP + Zod + SVG + Web Audio API، وPixiJS فقط للمحطات التي تحتاج مشاهد تفاعلية ثنائية الأبعاد متقدمة. إذا كانت مكتبة غير مدعومة استخدم بديلًا مستقرًا.
+
+أنشئ 25 محطة حقيقية. لكل محطة:
+الرقم، الاسم، الفصل، المكان، المشهد، المقدمة، نوع التفاعل، السؤال، الخيارات، الإجابة الصحيحة، التلميح، المعلومة التعليمية، النقاط، المكافأة، الختم والمحطة التالية.
+
+تسلسل المحطة:
+مشهد → مقدمة → تجربة تفاعلية → سؤال → إجابة → معلومة تعليمية → مكافأة → ختم المحطة → المحطة التالية.
+
+نوّع التجارب:
+خريطة تفاعلية، اكتشاف، ترتيب، بطاقات، مخطوطات، تذاكر، ألغاز، كشف تدريجي، مطابقة، اختيار وتتبع مسار.
+
+غار حراء:
+مشهد ليلي لجبل النور، ثم تجربة اكتشاف، ثم سؤال، ثم معلومة، ثم ختم.
+
+الهجرة:
+خريطة تفاعلية مبسطة يكتشف فيها الطفل نقاط الرحلة تدريجيًا.
+
+أنشئ:
+جواز رحلة، حقيبة، كنز قيم، شارات وتحديات.
+
+النقاط فردية فقط، ولا توجد مجموعات أو فرق.
+
+احفظ:
+المحطة الحالية، المحطات المكتملة، النقاط، التذاكر، الشارات، القيم وآخر إنجاز باستخدام LocalStorage أو آلية مناسبة.
+
+المحتوى التاريخي إلزامي:
+راجع صحة المعلومات والأحداث والأماكن والتواريخ والأسئلة والإجابات. لا تخترع أحاديث أو أقوالًا أو أحداثًا، ولا تنسب قولًا للنبي ﷺ دون تحقق.
+
+ممنوع تجسيد النبي محمد ﷺ بأي شكل:
+لا وجه، لا جسم، لا ظل، لا شخصية تمثله.
+
+يجب أن تكون الواجهة RTL ومتجاوبة مع الهاتف والتابلت والكمبيوتر، ولا يوجد Horizontal Scroll أو Text Overflow.
+
+بعد البناء:
+راجع React وTypeScript وDOM وState وEvents وLocalStorage وTailwind وGSAP وZod وSVG وأي مكتبات مستخدمة. تأكد من تحميل جميع المكتبات والسكربتات دون أخطاء، وافحص Console وأصلح Runtime Errors وDOM Errors وBroken Imports ومشاكل Scroll والأزرار.
+
+نفّذ:
+BUILD → RUN → TEST → FIND ERRORS → FIX → RETEST → VISUAL QA → UX QA → FINAL POLISH.
+
+لا تعرض نسخة ناقصة أو شكلية.
+
+إذا لم يعجبني التصميم الأول:
+لا تعتبره نهائيًا. حلّل التصميم الحالي وحدد نقاط ضعفه ثم أعد بناءه وتحسينه بدل الاكتفاء بتعديلات سطحية.
+
+إذا قلت لك «لا يعجبني» أو «أريدها أكثر احترافية»، اعتبر ذلك أمرًا بإعادة التحليل والتحسين وإعادة البناء، وليس طلبًا للعودة إلى نسخة بسيطة.
+
+النتيجة المطلوبة:
+تجربة تعليمية Premium تجمع Adventure + Discovery + Education + Storytelling + Gamification وتجعل المستخدم يشعر بأنه داخل رحلة تفاعلية حقيقية في سيرة نبينا محمد ﷺ.`;
+
+document.getElementById("promptPreview").textContent=promptText;
+
+async function copyPrompt(){
+ try{
+  await navigator.clipboard.writeText(promptText);
+  const t=document.getElementById("toast");t.classList.add("show");
+  setTimeout(()=>t.classList.remove("show"),1800);
+ }catch(e){
+  const ta=document.createElement("textarea");ta.value=promptText;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();
+  const t=document.getElementById("toast");t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1800);
+ }
+}
+</script>
+</body>
+</html>
